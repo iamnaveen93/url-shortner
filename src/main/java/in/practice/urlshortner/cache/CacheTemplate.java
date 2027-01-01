@@ -13,6 +13,7 @@ import java.util.concurrent.TimeUnit;
 @Component
 @Slf4j
 public class CacheTemplate {
+    
 
     private static final String CACHE_KEY_PREFIX = "shortcode:";
     private final RedisTemplate<String, String> redisTemplate;
