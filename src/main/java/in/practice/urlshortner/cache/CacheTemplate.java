@@ -16,7 +16,6 @@ public class CacheTemplate {
 
     private static final String CACHE_KEY_PREFIX = "shortcode:";
     private final RedisTemplate<String, String> redisTemplate;
-
     
     public CacheTemplate(RedisTemplate<String, String> redisTemplate) {
         this.redisTemplate = redisTemplate;
